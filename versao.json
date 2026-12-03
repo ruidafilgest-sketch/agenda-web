@@ -1,9 +1,9 @@
 {
-  "versao": "1.1",
+  "versao": "1.2",
   "apk": "https://ruidafilgest-sketch.github.io/agenda-web/AgendaRG.apk",
   "novidades": [
-    "Novo visual azul-noite e ouro",
-    "Ícone novo",
-    "Aviso automático de novas versões"
+    "Importar ficheiros de calendário (.ics) — botão + › Importar ficheiro de calendário",
+    "No PC: arraste o ficheiro .ics para a janela da Agenda",
+    "Títulos compridos aparecem completos no editor"
   ]
 }
